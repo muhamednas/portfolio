@@ -72,7 +72,9 @@ export default function Hero() {
 
           <div className="flex flex-wrap items-center gap-4">
             <a 
-              href="#"
+              href={`${import.meta.env.BASE_URL}MohamedNasir_CV.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 px-6 py-3 rounded-full bg-white text-background font-medium hover:scale-105 transition-transform"
             >
               <FileText className="w-4 h-4" />
